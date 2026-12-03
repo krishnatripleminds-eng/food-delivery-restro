@@ -1,0 +1,87 @@
+{
+  "expo": {
+    "name": "mealora-restaurant",
+    "slug": "mealora-restaurant",
+    "version": "1.0.0",
+    "runtimeVersion": { "policy": "appVersion" },
+    "updates": {
+      "url": "https://u.expo.dev/069c9f62-28f0-49e9-9e28-03e33e7757b1",
+      "checkAutomatically": "NEVER"
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mealora.restaurant",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleURLTypes": [
+          {
+            "CFBundleTypeRole": "Editor",
+            "CFBundleURLSchemes": [
+              "com.googleusercontent.apps.711504776908-0as1dbati2rm8sqlj1ubhsbsrf4gl0ba",
+              "com.mealora.restaurant"
+            ]
+          }
+        ]
+      }
+    },
+    "android": {
+      "package": "com.mealora.restaurant",
+      "softwareKeyboardLayoutMode": "resize",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "category": [
+            "DEFAULT",
+            "BROWSABLE"
+          ],
+          "data": [
+            {
+              "scheme": "com.mealora.restaurant"
+            }
+          ]
+        }
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-web-browser",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Mealora Restaurant to use your location to define your delivery area."
+        }
+      ],
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.711504776908-0as1dbati2rm8sqlj1ubhsbsrf4gl0ba"
+        }
+      ]
+    ],
+    "scheme": "com.mealora.restaurant",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "069c9f62-28f0-49e9-9e28-03e33e7757b1"
+      }
+    }
+  }
+}
