@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "322723754633",
+    "project_id": "mealora-703d2",
+    "storage_bucket": "mealora-703d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322723754633:android:d94eb456517e30ed608c58",
+        "android_client_info": {
+          "package_name": "com.mealora.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "322723754633-qu30610vrno79hm8gqsj4ovv1rdj0ofc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mealora.app",
+            "certificate_hash": "1dae91206c3e83379711430229d421a26675eaba"
+          }
+        },
+        {
+          "client_id": "322723754633-albdnp0v2se2qo9u7lvlmjrankmjnihc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXJSrrmXmE3K-sImklyRSyWlHZoNoPmk4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "322723754633-albdnp0v2se2qo9u7lvlmjrankmjnihc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

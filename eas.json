@@ -11,7 +11,19 @@
     },
     "preview": {
       "channel": "preview",
-      "distribution": "internal"
+      "distribution": "internal",
+      "android": { "buildType": "apk" },
+      "env": {
+        "EXPO_PUBLIC_API_BASE_URL": "https://mealora-restaurant-api.onrender.com/api/v1",
+        "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyATLL1phSHJmOwHh_1hYUkl6i5CbzoDSEA",
+        "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "mealora-703d2.firebaseapp.com",
+        "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "mealora-703d2",
+        "EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET": "mealora-703d2.firebasestorage.app",
+        "EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID": "322723754633",
+        "EXPO_PUBLIC_FIREBASE_APP_ID": "1:322723754633:web:09e9a78de58bd7c5608c58",
+        "EXPO_PUBLIC_FIREBASE_MEASUREMENT_ID": "G-N302K7MZ7Z",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "322723754633-albdnp0v2se2qo9u7lvlmjrankmjnihc.apps.googleusercontent.com"
+      }
     },
     "production": {
       "channel": "production",

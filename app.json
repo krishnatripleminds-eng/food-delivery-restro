@@ -30,7 +30,8 @@
       }
     },
     "android": {
-      "package": "com.mealora.restaurant",
+      "package": "com.mealora.app",
+      "googleServicesFile": "./google-services.json",
       "softwareKeyboardLayoutMode": "resize",
       "intentFilters": [
         {
@@ -41,7 +42,7 @@
           ],
           "data": [
             {
-              "scheme": "com.mealora.restaurant"
+              "scheme": "com.mealora.app"
             }
           ]
         }
@@ -78,7 +79,7 @@
         }
       ]
     ],
-    "scheme": "com.mealora.restaurant",
+    "scheme": "com.mealora.app",
     "extra": {
       "router": {
         "asyncRoutes": {
