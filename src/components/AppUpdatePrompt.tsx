@@ -6,7 +6,9 @@ export function AppUpdatePrompt({ safeToRestart, safetyReady }: { safeToRestart:
   const lastCheckedAt = useRef(0);
   const prompted = useRef(false);
   const safeRestartRef = useRef(safeToRestart);
-  safeRestartRef.current = safeToRestart;
+  useEffect(() => {
+    safeRestartRef.current = safeToRestart;
+  }, [safeToRestart]);
   useEffect(() => {
     if (!safetyReady || __DEV__ || !Updates.isEnabled) return;
     let cancelled = false;
